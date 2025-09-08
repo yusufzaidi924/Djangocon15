@@ -40,4 +40,3 @@ Then you may check out the 3 different versions:
 - http://localhost:8000/serialized/
 - http://localhost:8000/pre-rendered/
 
-Feedback and suggestions are welcome. Get in touch! [@julienphalip](https://twitter.com/julienphalip)
